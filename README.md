@@ -6,9 +6,9 @@ An online retailer sells thousands of products. If it stocks too much, cash sits
 
 This project uses two years of real sales history to answer two questions for every product: how much backup stock to keep, and when to place the next order.
 
-Problem: There is no clear, data-based rule for when to reorder, so stock decisions rely on guesswork.
+**Problem**: There is no clear, data-based rule for when to reorder, so stock decisions rely on guesswork.
 
-Objective: Build a simple reorder system and a dashboard that shows which products to reorder first and which deserve the most attention.
+**Objective**: Build a simple reorder system and a dashboard that shows which products to reorder first and which deserve the most attention.
 
 ## 2. Data Structure Overview
 - **Source:** UCI Online Retail II dataset, real sales from a UK online gift retailer.
